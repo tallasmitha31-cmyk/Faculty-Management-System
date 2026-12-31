@@ -1,0 +1,30 @@
+FRIGGA CLOUD ASSESSMENT - START HERE
+
+1. Install Node.js LTS from https://nodejs.org/ (choose the LTS version).
+2. Install MongoDB Community Server from https://www.mongodb.com/try/download/community
+   OR create a free MongoDB Atlas database at https://www.mongodb.com/atlas.
+3. Open this extracted folder in VS Code.
+4. In VS Code terminal:
+   cd server
+   npm install
+5. Copy server/.env.example to server/.env. Keep the default URI if local MongoDB is running.
+6. Start backend:
+   npm run dev
+7. Open a SECOND terminal:
+   cd client
+   npm install
+   npm run dev
+8. Open the localhost URL shown in the terminal (usually http://localhost:5173).
+
+VS CODE EXTENSIONS TO INSTALL:
+- ES7+ React/Redux/React-Native snippets (dsznajder)
+- Prettier - Code formatter (esbenp)
+- MongoDB for VS Code (MongoDB)
+- ESLint (Microsoft) - optional but useful
+- Code0 (Frigga) - required by the assessment; you already signed in.
+
+IMPORTANT:
+- Code0 is an AI development assistant; it does not replace Node.js or MongoDB.
+- Do not share your .env file or MongoDB password.
+- Read README.md for API routes and testing checklist.
+- This project source has been generated, but you must install dependencies and test it on your computer with your MongoDB connection before submitting.
